@@ -1,0 +1,29 @@
+{
+  "data": "synthetic, not a real utility dataset",
+  "seed": 42,
+  "rows": {
+    "train": 1440,
+    "validation": 480,
+    "test": 480
+  },
+  "test_anomalies": 35,
+  "isolation_forest": {
+    "precision": 0.7447,
+    "recall": 1.0,
+    "f1": 0.8537,
+    "roc_auc": 0.9989,
+    "average_precision": 0.9737,
+    "flagged": 47,
+    "threshold": 0.686714
+  },
+  "absolute_residual_baseline": {
+    "precision": 0.7447,
+    "recall": 1.0,
+    "f1": 0.8537,
+    "roc_auc": 1.0,
+    "average_precision": 1.0,
+    "flagged": 47,
+    "threshold": 0.602559
+  },
+  "warning": "This demo is for learning, not operational alerts."
+}
