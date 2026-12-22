@@ -1,0 +1,102 @@
+{
+  "data": "synthetic daily retail demand",
+  "seed": 42,
+  "test_protocol": "chronological split; rolling one-day-ahead; fixed model",
+  "train_examples": 570,
+  "test_days": 146,
+  "gradient_boosting": {
+    "mae_units": 7.4503,
+    "rmse_units": 9.0946
+  },
+  "seasonal_naive": {
+    "mae_units": 12.6233,
+    "rmse_units": 16.3387
+  },
+  "next_day_no_promotion": 134.35,
+  "first_14_test_days": [
+    {
+      "day": 584,
+      "actual": 148,
+      "model": 155.25,
+      "naive": 134
+    },
+    {
+      "day": 585,
+      "actual": 108,
+      "model": 102.95,
+      "naive": 133
+    },
+    {
+      "day": 586,
+      "actual": 88,
+      "model": 89.21,
+      "naive": 95
+    },
+    {
+      "day": 587,
+      "actual": 99,
+      "model": 91.07,
+      "naive": 107
+    },
+    {
+      "day": 588,
+      "actual": 127,
+      "model": 104.07,
+      "naive": 102
+    },
+    {
+      "day": 589,
+      "actual": 135,
+      "model": 122.5,
+      "naive": 119
+    },
+    {
+      "day": 590,
+      "actual": 159,
+      "model": 155.3,
+      "naive": 140
+    },
+    {
+      "day": 591,
+      "actual": 121,
+      "model": 124.79,
+      "naive": 148
+    },
+    {
+      "day": 592,
+      "actual": 103,
+      "model": 101.55,
+      "naive": 108
+    },
+    {
+      "day": 593,
+      "actual": 82,
+      "model": 90.77,
+      "naive": 88
+    },
+    {
+      "day": 594,
+      "actual": 100,
+      "model": 94.36,
+      "naive": 99
+    },
+    {
+      "day": 595,
+      "actual": 119,
+      "model": 110.61,
+      "naive": 127
+    },
+    {
+      "day": 596,
+      "actual": 120,
+      "model": 122.4,
+      "naive": 135
+    },
+    {
+      "day": 597,
+      "actual": 130,
+      "model": 126.46,
+      "naive": 159
+    }
+  ]
+}
