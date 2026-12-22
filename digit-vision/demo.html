@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Digit Vision</title>
+<style>
+*{box-sizing:border-box}body{background:#101827;color:#e7efff;font:16px system-ui;margin:0;padding:24px}main{max-width:760px;margin:24px auto}h1{font-size:clamp(32px,6vw,48px);letter-spacing:-2px;margin:0}.muted{color:#adc0dd}section{display:flex;align-items:center;flex-wrap:wrap;gap:30px;background:#17253a;border:1px solid #384a62;border-radius:20px;padding:24px;margin:24px 0}#grid{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;width:min(280px,100%);touch-action:none}.pixel{aspect-ratio:1;background:#2a3d59;border:0;border-radius:4px;color:transparent}.pixel.on{background:#8ce4fd}button{font:inherit;cursor:pointer;border-radius:8px;padding:12px 18px;border:1px solid #6f8bad;background:#213a59;color:white}button.primary{background:#81dbf2;color:#0f2034;border:0;font-weight:bold}#result{font-size:52px;font-weight:bold;margin:8px 0}.actions{display:flex;gap:8px;flex-wrap:wrap}footer{color:#adc0dd;font-size:14px}
+</style>
+<main><p class="muted">Computer vision experiment</p><h1>Digit Vision</h1><p class="muted">Toggle cells in the 8 × 8 grid to create a digit, then send its pixel values to the local model.</p>
+<section><div id="grid" aria-label="8 by 8 pixel grid"></div><div><p class="muted">Predicted digit</p><p id="result" aria-live="polite">—</p><div class="actions"><button class="primary" id="predict">Predict</button><button id="clear">Clear</button></div><p id="status" class="muted" role="status"></p></div></section><footer>Demonstration only. Trained on the scikit-learn 8 × 8 digits dataset; manual drawings are out-of-distribution.</footer></main>
+<script>
+const pixels=Array(64).fill(0), grid=document.querySelector('#grid'), result=document.querySelector('#result'),status=document.querySelector('#status');
+for(let i=0;i<64;i++){const b=document.createElement('button');b.className='pixel';b.type='button';b.style.padding=0;b.setAttribute('aria-label','Pixel '+(i+1));b.setAttribute('aria-pressed','false');b.onclick=()=>{pixels[i]=pixels[i]?0:16;b.classList.toggle('on',!!pixels[i]);b.setAttribute('aria-pressed',String(!!pixels[i]));};grid.appendChild(b);}
+document.querySelector('#clear').onclick=()=>{pixels.fill(0);grid.querySelectorAll('button').forEach(b=>{b.classList.remove('on');b.setAttribute('aria-pressed','false')});result.textContent='—';status.textContent=''};
+document.querySelector('#predict').onclick=async()=>{if(!pixels.some(Boolean)){status.textContent='Draw a digit first.';return}status.textContent='Predicting…';try{const res=await fetch('/predict',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({pixels})});if(!res.ok)throw Error('Prediction failed');const json=await res.json();result.textContent=json.digit;status.textContent='Prediction received.'}catch(e){status.textContent=e.message}};
+</script>
+</html>

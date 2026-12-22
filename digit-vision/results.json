@@ -1,0 +1,246 @@
+{
+  "data": "scikit-learn bundled optical handwritten digits dataset (8x8 grayscale)",
+  "seed": 42,
+  "train_size": 1347,
+  "test_size": 450,
+  "fixed_scale_svc_accuracy": 0.9911,
+  "fixed_scale_svc_macro_f1": 0.9911,
+  "standard_scale_svc_accuracy": 0.98,
+  "majority_baseline_accuracy": 0.1022,
+  "confusion_matrix": [
+    [
+      45,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      46,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      44,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      46,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      45,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      45,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      45,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      45,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      41,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      44
+    ]
+  ],
+  "noise_stress_test": [
+    {
+      "noise_std": 0.0,
+      "fixed_scale_accuracy": 0.9911,
+      "standard_scale_accuracy": 0.98
+    },
+    {
+      "noise_std": 0.5,
+      "fixed_scale_accuracy": 0.9911,
+      "standard_scale_accuracy": 0.2667
+    },
+    {
+      "noise_std": 1.0,
+      "fixed_scale_accuracy": 0.9889,
+      "standard_scale_accuracy": 0.1644
+    },
+    {
+      "noise_std": 2.0,
+      "fixed_scale_accuracy": 0.9889,
+      "standard_scale_accuracy": 0.1244
+    },
+    {
+      "noise_std": 4.0,
+      "fixed_scale_accuracy": 0.9489,
+      "standard_scale_accuracy": 0.1044
+    }
+  ],
+  "protocol_note": "Exploratory robustness comparison: fixed scaling added after observing poor standardized-pixel performance under noise; requires independent confirmation.",
+  "example": {
+    "actual": 1,
+    "predicted": 1,
+    "pixels": [
+      [
+        0,
+        0,
+        8,
+        16,
+        15,
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        16,
+        16,
+        16,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        16,
+        16,
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        16,
+        16,
+        12,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        16,
+        16,
+        13,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        16,
+        16,
+        11,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        16,
+        16,
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        15,
+        15,
+        0,
+        0,
+        0
+      ]
+    ]
+  }
+}
