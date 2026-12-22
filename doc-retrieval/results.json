@@ -1,0 +1,38 @@
+{
+  "dataset": "8 original knowledge articles and 8 hand-authored queries",
+  "queries": 8,
+  "metrics": {
+    "tfidf": {
+      "recall_at_3": 1.0,
+      "mrr_at_3": 1.0,
+      "top_1_accuracy": 1.0,
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "word_overlap_baseline": {
+      "recall_at_3": 1.0,
+      "mrr_at_3": 1.0,
+      "top_1_accuracy": 1.0,
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "out_of_corpus_abstention": true,
+  "limitation": "Tiny demonstration; no statistically reliable production-quality claim."
+}

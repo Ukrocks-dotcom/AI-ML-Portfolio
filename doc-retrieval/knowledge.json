@@ -1,0 +1,10 @@
+[
+  {"id":"ml-split","title":"Train and test splits","text":"Separate training examples from an untouched test set. Use a validation set to select hyperparameters. Fitting preprocessing on training data prevents data leakage."},
+  {"id":"time-series","title":"Forecasting without future leakage","text":"Use a chronological split for time series. Lag features use previous observations. A seven-day seasonal naive baseline copies the value from the same weekday last week."},
+  {"id":"retrieval","title":"Document retrieval","text":"Term frequency inverse document frequency (TF-IDF) gives rare informative terms a higher weight. Cosine similarity compares a query vector to document vectors. Return source identifiers with retrieved passages."},
+  {"id":"classification","title":"Classification evaluation","text":"Precision measures correctness among positive predictions. Recall measures how many true positives are found. The F1 score is the harmonic mean of precision and recall. A confusion matrix counts classification outcomes."},
+  {"id":"uncertainty","title":"Uncertainty and abstention","text":"A system may abstain when evidence is weak rather than present unreliable answers. A threshold must be selected on validation data. A raw model score is not automatically a calibrated probability."},
+  {"id":"pipeline","title":"Reproducible machine learning","text":"A reproducible experiment specifies dependencies, data provenance, a random seed and evaluation protocol. Scikit-learn Pipeline bundles preprocessing and estimation so training transformations are reused at inference."},
+  {"id":"git","title":"Version control","text":"Git staging selects changes for a commit. A commit is a recorded snapshot of the repository. Push uploads local commits to a remote repository. Pull requests support review of proposed changes."},
+  {"id":"testing","title":"Testing Python","text":"A unit test checks a small function on known inputs. Edge cases include empty lists, duplicates and invalid values. Continuous integration runs tests automatically on repository pushes and pull requests."}
+]
