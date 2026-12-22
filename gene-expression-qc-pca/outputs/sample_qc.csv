@@ -1,0 +1,15 @@
+sample_id,library_size,detected_genes,detected_fraction,pass_qc,reason,group,simulation_note
+SAMPLE_01,3239,80,1.0,True,pass,A,typical
+SAMPLE_02,2499,80,1.0,True,pass,A,typical
+SAMPLE_03,2355,80,1.0,True,pass,A,typical
+SAMPLE_04,2421,80,1.0,True,pass,A,typical
+SAMPLE_05,3224,80,1.0,True,pass,A,typical
+SAMPLE_06,2746,80,1.0,True,pass,A,typical
+SAMPLE_07,2477,80,1.0,True,pass,A,typical
+SAMPLE_08,3119,80,1.0,True,pass,B,typical
+SAMPLE_09,2744,80,1.0,True,pass,B,typical
+SAMPLE_10,3416,80,1.0,True,pass,B,typical
+SAMPLE_11,3065,80,1.0,True,pass,B,typical
+SAMPLE_12,3022,80,1.0,True,pass,B,typical
+SAMPLE_13,75,44,0.55,False,low_depth,B,injected_low_depth
+SAMPLE_14,663,18,0.225,False,low_detection,B,injected_dropout

@@ -1,0 +1,15 @@
+sample_id,group,simulation_note
+SAMPLE_01,A,typical
+SAMPLE_02,A,typical
+SAMPLE_03,A,typical
+SAMPLE_04,A,typical
+SAMPLE_05,A,typical
+SAMPLE_06,A,typical
+SAMPLE_07,A,typical
+SAMPLE_08,B,typical
+SAMPLE_09,B,typical
+SAMPLE_10,B,typical
+SAMPLE_11,B,typical
+SAMPLE_12,B,typical
+SAMPLE_13,B,injected_low_depth
+SAMPLE_14,B,injected_dropout
